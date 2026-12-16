@@ -6,11 +6,11 @@
 
 /* >>>>>>>>>>>>>>>>  ISI 2 BARIS INI (dari Supabase)  <<<<<<<<<<<<<<<<<<<
    Supabase Dashboard -> Project Settings -> API
-     - Project URL        -> SUPABASE_URL
-     - anon public key    -> SUPABASE_ANON_KEY
+     - Project URL        -> https://bpugsxrrfcltgrxizwyy.supabase.co
+     - anon public key    -> sb_publishable_0I8UUIpB2cHbjQ02DpMmqQ_yJfWsvii
    (JANGAN pakai service_role key di sini!)                              */
-const SUPABASE_URL = "ISI_PROJECT_URL_SUPABASE_LU";        // contoh: https://abcdxyz.supabase.co
-const SUPABASE_ANON_KEY = "ISI_ANON_PUBLIC_KEY_SUPABASE_LU"; // diawali eyJ...
+const SUPABASE_URL = "https://bpugsxrrfcltgrxizwyy.supabase.co";        // contoh: https://abcdxyz.supabase.co
+const SUPABASE_ANON_KEY = "sb_publishable_0I8UUIpB2cHbjQ02DpMmqQ_yJfWsvii"; // diawali eyJ...
 /* >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> */
 
 (function initSafariOtpGate() {
